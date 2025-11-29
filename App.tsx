@@ -45,19 +45,19 @@ const Navbar: React.FC = () => {
                 href="#features"
                 className="text-slate-400 hover:text-brand-400 font-mono text-sm hover:underline decoration-brand-500/50 underline-offset-4 transition-all"
               >
-                ./what-you-get
+                Features
               </a>
               <a
                 href="#types"
                 className="text-slate-400 hover:text-brand-400 font-mono text-sm hover:underline decoration-brand-500/50 underline-offset-4 transition-all"
               >
-                ./projects
+                Projects
               </a>
               <a
                 href="#pricing"
                 className="text-slate-400 hover:text-brand-400 font-mono text-sm hover:underline decoration-brand-500/50 underline-offset-4 transition-all"
               >
-                ./pricing
+                Pricing
               </a>
               <Button
                 href={WHATSAPP_LINK}
@@ -94,21 +94,21 @@ const Navbar: React.FC = () => {
               onClick={() => setIsOpen(false)}
               className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800"
             >
-              ./what-you-get
+              Features
             </a>
             <a
               href="#types"
               onClick={() => setIsOpen(false)}
               className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800"
             >
-              ./projects
+              Projects
             </a>
             <a
               href="#pricing"
               onClick={() => setIsOpen(false)}
               className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800"
             >
-              ./pricing
+              Pricing
             </a>
             <div className="mt-4 px-3">
               <Button href={WHATSAPP_LINK} fullWidth>
