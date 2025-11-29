@@ -201,7 +201,7 @@ const CodeBlockDisplay = () => {
 
 const HeroSection: React.FC = () => {
   return (
-    <div className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-grid">
+    <div className="relative pt-20 pb-16 lg:pt-28 lg:pb-20 overflow-hidden bg-grid">
       {/* Radical Gradient Glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-brand-900/20 blur-[120px] rounded-full pointer-events-none"></div>
 
@@ -450,7 +450,7 @@ function App() {
         </Section>
 
         {/* Section 5: CTA */}
-        <section className="py-24 px-4 bg-grid border-t border-slate-900 relative">
+        <section className="py-16 px-4 bg-grid border-t border-slate-900 relative">
           <div className="absolute inset-0 bg-gradient-to-t from-brand-900/10 to-transparent pointer-events-none"></div>
 
           <div className="max-w-4xl mx-auto text-center relative z-10">

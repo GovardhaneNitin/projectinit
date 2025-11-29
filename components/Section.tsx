@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 interface SectionProps {
   id?: string;
@@ -8,18 +8,24 @@ interface SectionProps {
   grid?: boolean;
 }
 
-const Section: React.FC<SectionProps> = ({ id, className = '', children, darker = false, grid = false }) => {
+const Section: React.FC<SectionProps> = ({
+  id,
+  className = "",
+  children,
+  darker = false,
+  grid = false,
+}) => {
   return (
-    <section 
-      id={id} 
-      className={`py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden ${darker ? 'bg-[#050a14]' : 'bg-transparent'} ${className}`}
+    <section
+      id={id}
+      className={`py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden ${
+        darker ? "bg-[#050a14]" : "bg-transparent"
+      } ${className}`}
     >
       {grid && (
         <div className="absolute inset-0 bg-grid opacity-30 pointer-events-none"></div>
       )}
-      <div className="max-w-7xl mx-auto relative z-10">
-        {children}
-      </div>
+      <div className="max-w-7xl mx-auto relative z-10">{children}</div>
     </section>
   );
 };
