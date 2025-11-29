@@ -96,7 +96,7 @@ export const PRICING_TIERS: PricingTier[] = [
   {
     id: "basic",
     name: "Basic Mini Project",
-    priceRange: "₹1999–₹3999",
+    priceRange: "Starting from ₹500",
     features: [
       "Core Source Code",
       "Basic Synopsis",
@@ -108,7 +108,7 @@ export const PRICING_TIERS: PricingTier[] = [
   {
     id: "standard",
     name: "Standard Web/App Project",
-    priceRange: "₹3999–₹8999",
+    priceRange: "Starting from ₹1500",
     features: [
       "Full Source Code",
       "Complete Documentation",
@@ -121,7 +121,7 @@ export const PRICING_TIERS: PricingTier[] = [
   {
     id: "premium",
     name: "Premium ML/Full Stack",
-    priceRange: "₹8999–₹14999",
+    priceRange: "Starting from ₹3000",
     features: [
       "Advanced Algorithms/AI",
       "Research Paper Support",

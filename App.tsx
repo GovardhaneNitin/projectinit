@@ -276,12 +276,16 @@ function App() {
 
         {/* Section 2: What You Get */}
         <Section id="features" darker className="border-t border-slate-900">
-          <div className="mb-16">
+          <div className="mb-16 text-center">
             <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
               <span className="text-brand-500 font-mono text-xl mr-2">01.</span>
               What You Get
             </h2>
-            <div className="h-1 w-20 bg-brand-600 rounded-full"></div>
+            <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
+            <p className="text-slate-400 mt-4 max-w-2xl mx-auto">
+              Everything you need for a complete project submission, delivered
+              with precision and care
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -314,63 +318,65 @@ function App() {
 
         {/* Section 3: Popular Project Types */}
         <Section id="types" grid>
-          <div className="mb-16">
+          <div className="mb-16 text-center">
             <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
               <span className="text-brand-500 font-mono text-xl mr-2">02.</span>
               Popular Project Types
             </h2>
-            <div className="h-1 w-20 bg-brand-600 rounded-full"></div>
+            <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
+            <p className="text-slate-400 mt-4 max-w-2xl mx-auto">
+              From web apps to AI/ML solutions, we deliver cutting-edge projects
+              tailored to your needs
+            </p>
           </div>
 
-          <div className="grid lg:grid-cols-12 gap-8">
-            {/* Left Column: File Tree Visual */}
-            <div className="lg:col-span-5 bg-slate-900/80 border border-slate-800 rounded-lg p-6 font-mono text-sm">
-              <div className="flex items-center gap-2 text-slate-400 border-b border-slate-800 pb-4 mb-4">
-                <Terminal className="w-4 h-4" />
-                <span>~/project-types</span>
-              </div>
-              <ul className="space-y-4">
-                {PROJECT_TYPES.map((type, index) => (
-                  <li key={type.id} className="group">
-                    <div className="flex items-center gap-2 text-slate-200 font-semibold group-hover:text-brand-400 transition-colors">
-                      <span className="text-slate-600">├─</span>
-                      <type.icon className="w-4 h-4" />
-                      {type.title}
-                    </div>
-                    <div className="ml-8 mt-1 pl-2 border-l border-slate-800 text-slate-500 text-xs">
-                      <span className="text-slate-600">└──</span> Tech:{" "}
-                      <span className="text-brand-500/80">{type.examples}</span>
-                    </div>
-                  </li>
-                ))}
-                <li className="text-slate-600 animate-pulse">
-                  <span>└─</span>{" "}
-                  <span className="inline-block w-2 h-4 bg-brand-500 align-middle"></span>
-                </li>
-              </ul>
-            </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {PROJECT_TYPES.map((type, idx) => (
+              <div
+                key={type.id}
+                className="group relative bg-gradient-to-br from-slate-900/90 to-slate-900/50 border border-slate-800 hover:border-brand-500/50 rounded-xl p-6 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-2xl hover:shadow-brand-500/10"
+              >
+                {/* Number Badge */}
+                <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-500 text-xs font-mono group-hover:bg-brand-500 group-hover:text-black group-hover:border-brand-400 transition-all">
+                  {idx + 1}
+                </div>
 
-            {/* Right Column: Decorative or Info */}
-            <div className="lg:col-span-7 flex flex-col justify-center">
-              <div className="grid gap-4">
-                {PROJECT_TYPES.map((type, idx) => (
-                  <div
-                    key={type.id}
-                    className="flex items-center p-4 bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-lg transition-all"
-                  >
-                    <div className="mr-4 text-slate-500 font-mono text-xs">
-                      0{idx + 1}
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-slate-200">{type.title}</h4>
-                      <p className="text-sm text-slate-400 font-mono mt-1 text-xs">
-                        {type.examples}
-                      </p>
-                    </div>
-                  </div>
-                ))}
+                {/* Icon */}
+                <div className="mb-4 w-12 h-12 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-brand-400 group-hover:bg-brand-500 group-hover:text-black group-hover:border-brand-400 group-hover:scale-110 transition-all duration-300">
+                  <type.icon className="w-6 h-6" />
+                </div>
+
+                {/* Title */}
+                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-brand-400 transition-colors">
+                  {type.title}
+                </h3>
+
+                {/* Tech Stack */}
+                <div className="flex items-start gap-2 text-sm">
+                  <span className="text-slate-500 font-mono mt-0.5">{">"}</span>
+                  <p className="text-slate-400 font-mono leading-relaxed group-hover:text-slate-300 transition-colors">
+                    {type.examples}
+                  </p>
+                </div>
+
+                {/* Hover Effect Line */}
+                <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-brand-500 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
               </div>
-            </div>
+            ))}
+          </div>
+
+          {/* Bottom CTA */}
+          <div className="mt-12 text-center">
+            <p className="text-slate-500 font-mono text-sm mb-4">
+              // Don't see your project type? We handle custom requests too!
+            </p>
+            <Button
+              href={WHATSAPP_LINK}
+              variant="secondary"
+              className="inline-flex"
+            >
+              Discuss Your Project
+            </Button>
           </div>
         </Section>
 
@@ -379,11 +385,13 @@ function App() {
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
               <span className="text-brand-500 font-mono text-xl block mb-2">
-                03. Pricing Tiers
+                03. Pricing Guide
               </span>
             </h2>
             <p className="text-slate-400">
-              Simple flat-rate pricing for students.
+              Transparent pricing based on project complexity and requirements.
+              Each project is unique, and costs are determined by scope and
+              features.
             </p>
           </div>
 
@@ -441,7 +449,7 @@ function App() {
                     }
                     icon={false}
                   >
-                    Select_Plan
+                    Get_Quote
                   </Button>
                 </div>
               </div>
