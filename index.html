@@ -3,6 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2310b981' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='4 17 10 11 4 5'/%3E%3Cline x1='12' y1='19' x2='20' y2='19'/%3E%3C/svg%3E"
+    />
     <title>ProjectInit | Custom CSE/IT Projects</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -11,93 +16,192 @@
           extend: {
             colors: {
               brand: {
-                50: '#ecfdf5',
-                100: '#d1fae5',
-                400: '#34d399',
-                500: '#10b981', // Emerald/Green
-                600: '#059669',
-                900: '#064e3b',
+                50: "#ecfdf5",
+                100: "#d1fae5",
+                400: "#34d399",
+                500: "#10b981", // Emerald/Green
+                600: "#059669",
+                900: "#064e3b",
               },
               dark: {
-                950: '#020617', // Slate 950
-                900: '#0f172a', // Slate 900
-                800: '#1e293b', // Slate 800
+                950: "#020617", // Slate 950
+                900: "#0f172a", // Slate 900
+                800: "#1e293b", // Slate 800
               },
               code: {
-                bg: '#0d1117',
-                border: '#30363d',
-                text: '#c9d1d9',
-                keyword: '#ff7b72',
-                string: '#a5d6ff',
-                func: '#d2a8ff',
-              }
+                bg: "#0d1117",
+                border: "#30363d",
+                text: "#c9d1d9",
+                keyword: "#ff7b72",
+                string: "#a5d6ff",
+                func: "#d2a8ff",
+              },
             },
             fontFamily: {
-              sans: ['Inter', 'sans-serif'],
-              mono: ['JetBrains Mono', 'monospace'],
+              sans: ["Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
             },
             animation: {
-              'cursor': 'cursor .75s step-end infinite',
+              cursor: "cursor .75s step-end infinite",
             },
             keyframes: {
               cursor: {
-                '0%, 100%': { opacity: '1' },
-                '50%': { opacity: '0' },
-              }
-            }
+                "0%, 100%": { opacity: "1" },
+                "50%": { opacity: "0" },
+              },
+            },
           },
         },
-      }
+      };
     </script>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
-      
-      body { 
-        font-family: 'Inter', sans-serif;
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap");
+
+      body {
+        font-family: "Inter", sans-serif;
         background-color: #020617;
       }
-      
+
       .font-mono {
-        font-family: 'JetBrains Mono', monospace;
+        font-family: "JetBrains Mono", monospace;
       }
 
       .glass {
         background: rgba(15, 23, 42, 0.8);
         backdrop-filter: blur(12px);
         -webkit-backdrop-filter: blur(12px);
-        border-bottom: 1px solid rgba(255,255,255,0.05);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       }
 
       /* Coding Grid Background */
       .bg-grid {
         background-size: 40px 40px;
-        background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                          linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        background-image: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          );
       }
 
       .scrollbar-hide::-webkit-scrollbar {
-          display: none;
+        display: none;
       }
-      
+
       .scrollbar-hide {
-          -ms-overflow-style: none;
-          scrollbar-width: none;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* Loader Styles */
+      #loader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #020617;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        transition: opacity 0.5s ease, visibility 0.5s ease;
+      }
+
+      #loader.hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .loader-content {
+        text-align: center;
+      }
+
+      .loader-icon {
+        width: 50px;
+        height: 50px;
+        margin: 0 auto 25px;
+        border: 4px solid #1e293b;
+        border-top-color: #10b981;
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .loader-text {
+        font-family: "JetBrains Mono", monospace;
+        color: #10b981;
+        font-size: 16px;
+        margin-top: 10px;
+        letter-spacing: 0.05em;
+      }
+
+      .loader-dots::after {
+        content: "";
+        animation: dots 1.5s steps(4, end) infinite;
+      }
+
+      @keyframes dots {
+        0%,
+        20% {
+          content: "";
+        }
+        40% {
+          content: ".";
+        }
+        60% {
+          content: "..";
+        }
+        80%,
+        100% {
+          content: "...";
+        }
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
-  <body class="bg-dark-950 text-slate-200 antialiased selection:bg-brand-500 selection:text-white">
+    <script type="importmap">
+      {
+        "imports": {
+          "react/": "https://aistudiocdn.com/react@^19.2.0/",
+          "react": "https://aistudiocdn.com/react@^19.2.0",
+          "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body
+    class="bg-dark-950 text-slate-200 antialiased selection:bg-brand-500 selection:text-white"
+  >
+    <!-- Loader -->
+    <div id="loader">
+      <div class="loader-content">
+        <div class="loader-icon"></div>
+        <div class="loader-text">
+          <span>&lt;/&gt; loading</span>
+          <span class="loader-dots"></span>
+        </div>
+      </div>
+    </div>
+
     <div id="root"></div>
-  <script type="module" src="/index.tsx"></script>
-</body>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      // Hide loader when page is fully loaded
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          document.getElementById("loader").classList.add("hidden");
+        }, 1200);
+      });
+    </script>
+  </body>
 </html>
