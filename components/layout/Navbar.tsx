@@ -18,10 +18,26 @@ import Button from "../ui/Button";
 const Navbar: React.FC = () => {
   // State to control mobile menu visibility
   const [isOpen, setIsOpen] = React.useState(false);
+  const [isScrolled, setIsScrolled] = React.useState(false);
+
+  // Add scroll listener to detect when user scrolls
+  React.useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 glass">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav
+      className={`fixed left-1/2 -translate-x-1/2 z-50 transition-all duration-300 ${
+        isScrolled
+          ? "top-4 w-[95%] max-w-5xl rounded-2xl glass shadow-lg shadow-black/20 border border-slate-800/50"
+          : "top-0 w-full rounded-none bg-transparent border-b border-slate-900"
+      }`}
+    >
+      <div className="px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Brand Logo */}
           <div className="flex items-center gap-3 group cursor-pointer">
