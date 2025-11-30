@@ -1,3 +1,10 @@
+/**
+ * Application Constants
+ *
+ * Centralized configuration and data for the application.
+ * All content, pricing, and feature data is defined here for easy maintenance.
+ */
+
 import {
   Code2,
   Rocket,
@@ -13,9 +20,17 @@ import {
 } from "lucide-react";
 import { Feature, PricingTier, ProjectType } from "./types";
 
+/**
+ * WhatsApp Contact Link
+ * Pre-filled message for customer inquiries
+ */
 export const WHATSAPP_LINK =
   "https://wa.me/919503072082?text=Hi%2C%20I%20am%20interested%20in%20a%20project%20from%20ProjectInit";
 
+/**
+ * Features List
+ * Defines all features/benefits displayed in the Features section
+ */
 export const FEATURES: Feature[] = [
   {
     id: "source-code",
@@ -59,6 +74,10 @@ export const FEATURES: Feature[] = [
   },
 ];
 
+/**
+ * Project Types List
+ * Defines different categories of projects offered
+ */
 export const PROJECT_TYPES: ProjectType[] = [
   {
     id: "web",
@@ -92,6 +111,10 @@ export const PROJECT_TYPES: ProjectType[] = [
   },
 ];
 
+/**
+ * Pricing Tiers
+ * Defines all pricing plans with features and cost information
+ */
 export const PRICING_TIERS: PricingTier[] = [
   {
     id: "basic",
