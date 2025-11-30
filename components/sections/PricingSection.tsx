@@ -103,11 +103,11 @@ const PricingSection: React.FC = () => {
       {/* Section Header */}
       <div className="text-center max-w-2xl mx-auto mb-16">
         <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
-          <span className="text-brand-500 font-mono text-xl block mb-2">
-            03. Pricing Guide
-          </span>
+          <span className="text-brand-500 font-mono text-xl mr-2">03.</span>
+          Pricing Guide
         </h2>
-        <p className="text-slate-400">
+        <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
+        <p className="text-slate-400 mt-4">
           Transparent pricing based on project complexity and requirements. Each
           project is unique, and costs are determined by scope and features.
         </p>
