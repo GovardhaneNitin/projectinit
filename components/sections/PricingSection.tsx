@@ -14,9 +14,11 @@
 
 import React from "react";
 import { CheckCircle2 } from "lucide-react";
-import { PRICING_TIERS, WHATSAPP_LINK } from "../../constants";
+import { PRICING_TIERS } from "../../constants";
 import Section from "../ui/Section";
 import Button from "../ui/Button";
+import Modal from "../ui/Modal";
+import ProjectForm from "./ProjectForm";
 
 /**
  * Individual Pricing Card Component
@@ -28,6 +30,7 @@ interface PricingCardProps {
   priceRange: string;
   features: string[];
   recommended: boolean;
+  onQuoteClick: () => void;
 }
 
 const PricingCard: React.FC<PricingCardProps> = ({
@@ -35,6 +38,7 @@ const PricingCard: React.FC<PricingCardProps> = ({
   priceRange,
   features,
   recommended,
+  onQuoteClick,
 }) => {
   return (
     <div
@@ -80,7 +84,7 @@ const PricingCard: React.FC<PricingCardProps> = ({
 
         {/* CTA Button */}
         <Button
-          href={WHATSAPP_LINK}
+          onClick={onQuoteClick}
           variant={recommended ? "primary" : "secondary"}
           fullWidth
           className={recommended ? "shadow-lg shadow-brand-500/20" : ""}
@@ -98,35 +102,50 @@ const PricingCard: React.FC<PricingCardProps> = ({
  * Wraps all pricing cards with section heading
  */
 const PricingSection: React.FC = () => {
-  return (
-    <Section id="pricing" darker className="border-t border-slate-900">
-      {/* Section Header */}
-      <div className="text-center max-w-2xl mx-auto mb-16">
-        <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
-          <span className="text-brand-500 font-mono text-xl mr-2">03.</span>
-          Pricing Guide
-        </h2>
-        <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
-        <p className="text-slate-400 mt-4">
-          Transparent pricing based on project complexity and requirements. Each
-          project is unique, and costs are determined by scope and features.
-        </p>
-      </div>
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
 
-      {/* Pricing Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-        {PRICING_TIERS.map((tier) => (
-          <PricingCard
-            key={tier.id}
-            id={tier.id}
-            name={tier.name}
-            priceRange={tier.priceRange}
-            features={tier.features}
-            recommended={tier.recommended}
-          />
-        ))}
-      </div>
-    </Section>
+  return (
+    <>
+      <Section id="pricing" darker className="border-t border-slate-900">
+        {/* Section Header */}
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
+            <span className="text-brand-500 font-mono text-xl mr-2">03.</span>
+            Pricing Guide
+          </h2>
+          <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
+          <p className="text-slate-400 mt-4">
+            Transparent pricing based on project complexity and requirements.
+            Each project is unique, and costs are determined by scope and
+            features.
+          </p>
+        </div>
+
+        {/* Pricing Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {PRICING_TIERS.map((tier) => (
+            <PricingCard
+              key={tier.id}
+              id={tier.id}
+              name={tier.name}
+              priceRange={tier.priceRange}
+              features={tier.features}
+              recommended={tier.recommended}
+              onQuoteClick={() => setIsModalOpen(true)}
+            />
+          ))}
+        </div>
+      </Section>
+
+      {/* Project Form Modal */}
+      <Modal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+        title="Start Your Project"
+      >
+        <ProjectForm onSubmit={() => setIsModalOpen(false)} />
+      </Modal>
+    </>
   );
 };
 
