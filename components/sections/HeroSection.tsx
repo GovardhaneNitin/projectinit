@@ -58,7 +58,7 @@ const HeroSection: React.FC = () => {
                 </span>
                 <span className="text-brand-500">+</span>
                 <span className="bg-slate-800 px-2 py-1 rounded border border-slate-700">
-                  PPT
+                  Deployment
                 </span>
                 <span className="text-brand-500">=</span>
                 <span className="text-white font-bold">

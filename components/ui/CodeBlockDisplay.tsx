@@ -42,8 +42,8 @@ const CodeBlockDisplay: React.FC = () => {
           <span className="text-green-400">"Written"</span>;
         </div>
         <div className="pl-8">
-          <span className="text-purple-400">this</span>.ppt ={" "}
-          <span className="text-green-400">"Designed"</span>;
+          <span className="text-purple-400">this</span>.deployment ={" "}
+          <span className="text-green-400">"Ready to Deploy"</span>;
         </div>
         <div className="pl-8">
           <span className="text-purple-400">this</span>.status ={" "}

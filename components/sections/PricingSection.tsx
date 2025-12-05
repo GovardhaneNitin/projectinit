@@ -135,6 +135,25 @@ const PricingSection: React.FC = () => {
             />
           ))}
         </div>
+
+        {/* Payment Terms Callout */}
+        <div className="max-w-3xl mx-auto mt-12">
+          <div className="bg-gradient-to-r from-brand-900/30 via-brand-800/20 to-brand-900/30 border-2 border-brand-500/40 rounded-xl p-6 text-center">
+            <div className="flex items-center justify-center gap-3 mb-2">
+              <div className="w-2 h-2 bg-brand-500 rounded-full animate-pulse"></div>
+              <p className="text-brand-400 font-mono text-sm uppercase tracking-wider font-bold">
+                Payment Terms
+              </p>
+              <div className="w-2 h-2 bg-brand-500 rounded-full animate-pulse"></div>
+            </div>
+            <p className="text-white text-lg font-semibold">
+              50% Advance Payment Required to Start Your Project
+            </p>
+            <p className="text-slate-400 text-sm mt-2">
+              We ensure quality work with upfront commitment from both sides
+            </p>
+          </div>
+        </div>
       </Section>
 
       {/* Project Form Modal */}

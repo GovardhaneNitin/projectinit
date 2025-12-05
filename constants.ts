@@ -10,6 +10,8 @@ import {
   Rocket,
   FileText,
   Presentation,
+  ShieldCheck,
+  LifeBuoy,
   RefreshCcw,
   Clock,
   Smartphone,
@@ -34,43 +36,45 @@ export const WHATSAPP_LINK =
 export const FEATURES: Feature[] = [
   {
     id: "source-code",
-    title: "Full source code",
+    title: "Complete Source Code",
     description:
-      "Complete, clean, and commented codebase ready for inspection.",
+      "Fully functional, well-documented codebase with clear comments and best practices.",
     icon: Code2,
   },
   {
     id: "deployment",
-    title: "Deployment (web/app/ML)",
-    description: "We handle the environment setup and hosting configuration.",
+    title: "Live Deployment Included",
+    description:
+      "Your project hosted and running live, ready to demo instantly.",
     icon: Rocket,
   },
   {
     id: "docs",
-    title: "Synopsis + full documentation",
+    title: "Complete Documentation Package",
     description:
-      "SRS, System Design, Data Flow Diagrams, and final report included.",
+      "Synopsis, DFD, System Design, ER Diagrams, and comprehensive final report.",
     icon: FileText,
   },
   {
-    id: "ppt",
-    title: "PPT + viva questions",
+    id: "unique",
+    title: "100% Unique Project Guarantee",
     description:
-      "Professional slides and a curated list of expected viva questions.",
-    icon: Presentation,
+      "Every project is custom-built from scratch with no templates or plagiarism.",
+    icon: ShieldCheck,
   },
   {
     id: "changes",
-    title: "Free minor changes",
+    title: "Free Revisions & Adjustments",
     description:
-      "Post-delivery adjustments to ensure it meets your exact needs.",
+      "Unlimited minor changes post-delivery to match your requirements perfectly.",
     icon: RefreshCcw,
   },
   {
     id: "delivery",
-    title: "Delivery in 2–5 days",
-    description: "Rapid turnaround time so you never miss a deadline.",
-    icon: Clock,
+    title: "7-Day Post-Submission Support",
+    description:
+      "Get expert assistance and troubleshooting for a full week after delivery.",
+    icon: LifeBuoy,
   },
 ];
 
@@ -81,32 +85,34 @@ export const FEATURES: Feature[] = [
 export const PROJECT_TYPES: ProjectType[] = [
   {
     id: "web",
-    title: "Web Dev",
-    examples: "MERN, Django, Laravel",
+    title: "Web Development",
+    examples: "MERN Stack, LAMP Stack, E-commerce Sites, Portfolio Websites",
     icon: Globe,
   },
   {
     id: "app",
-    title: "App Dev",
-    examples: "Flutter, React Native",
+    title: "Mobile App Development",
+    examples: "React Native, Flutter, CRUD Apps, Authentication Systems",
     icon: Smartphone,
   },
   {
     id: "ai",
-    title: "AI/ML",
-    examples: "CNN, LLM, classification, clustering",
+    title: "AI/ML Projects",
+    examples:
+      "Image Classification, Prediction Models, LLM-Based Apps, Data Analysis",
     icon: Cpu,
   },
   {
     id: "dbms",
-    title: "DBMS + mini projects",
-    examples: "SQL queries, normalization, database management systems",
+    title: "Database & Backend Systems",
+    examples:
+      "SQL Projects, Database Design, Normalization, Management Systems",
     icon: Database,
   },
   {
     id: "fullstack",
-    title: "Final-year full-stack systems",
-    examples: "End-to-end enterprise applications with complex logic",
+    title: "Final Year Premium Projects",
+    examples: "Full-Stack Systems, Enterprise Apps, Advanced Architectures",
     icon: Layers,
   },
 ];
