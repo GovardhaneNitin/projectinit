@@ -13,14 +13,12 @@
 import React from "react";
 import { Menu, X, Terminal } from "lucide-react";
 import Button from "../ui/Button";
-import Modal from "../ui/Modal";
-import ProjectForm from "../sections/ProjectForm";
+import { WHATSAPP_LINK } from "../../constants";
 
 const Navbar: React.FC = () => {
   // State to control mobile menu visibility
   const [isOpen, setIsOpen] = React.useState(false);
   const [isScrolled, setIsScrolled] = React.useState(false);
-  const [isModalOpen, setIsModalOpen] = React.useState(false);
 
   // Add scroll listener to detect when user scrolls
   React.useEffect(() => {
@@ -30,6 +28,26 @@ const Navbar: React.FC = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // Smooth scroll handler
+  const handleSmoothScroll = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    targetId: string
+  ) => {
+    e.preventDefault();
+    const element = document.getElementById(targetId);
+
+    if (element) {
+      const offset = 80; // Offset for fixed navbar
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth",
+      });
+    }
+  };
 
   return (
     <>
@@ -58,24 +76,28 @@ const Navbar: React.FC = () => {
               <div className="ml-10 flex items-center space-x-8">
                 <a
                   href="#features"
+                  onClick={(e) => handleSmoothScroll(e, "features")}
                   className="text-slate-400 hover:text-brand-400 font-mono text-sm hover:underline decoration-brand-500/50 underline-offset-4 transition-all"
                 >
                   Features
                 </a>
                 <a
                   href="#types"
+                  onClick={(e) => handleSmoothScroll(e, "types")}
                   className="text-slate-400 hover:text-brand-400 font-mono text-sm hover:underline decoration-brand-500/50 underline-offset-4 transition-all"
                 >
                   Projects
                 </a>
                 <a
                   href="#pricing"
+                  onClick={(e) => handleSmoothScroll(e, "pricing")}
                   className="text-slate-400 hover:text-brand-400 font-mono text-sm hover:underline decoration-brand-500/50 underline-offset-4 transition-all"
                 >
                   Pricing
                 </a>
                 <Button
-                  onClick={() => setIsModalOpen(true)}
+                  as="a"
+                  href={WHATSAPP_LINK}
                   variant="primary"
                   className="!px-4 !py-2 text-xs uppercase tracking-wider"
                   icon={false}
@@ -108,31 +130,39 @@ const Navbar: React.FC = () => {
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 font-mono">
               <a
                 href="#features"
-                onClick={() => setIsOpen(false)}
+                onClick={(e) => {
+                  handleSmoothScroll(e, "features");
+                  setIsOpen(false);
+                }}
                 className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800"
               >
                 Features
               </a>
               <a
                 href="#types"
-                onClick={() => setIsOpen(false)}
+                onClick={(e) => {
+                  handleSmoothScroll(e, "types");
+                  setIsOpen(false);
+                }}
                 className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800"
               >
                 Projects
               </a>
               <a
                 href="#pricing"
-                onClick={() => setIsOpen(false)}
+                onClick={(e) => {
+                  handleSmoothScroll(e, "pricing");
+                  setIsOpen(false);
+                }}
                 className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800"
               >
                 Pricing
               </a>
               <div className="mt-4 px-3">
                 <Button
-                  onClick={() => {
-                    setIsModalOpen(true);
-                    setIsOpen(false);
-                  }}
+                  as="a"
+                  href={WHATSAPP_LINK}
+                  onClick={() => setIsOpen(false)}
                   fullWidth
                 >
                   START_PROJECT
@@ -142,15 +172,6 @@ const Navbar: React.FC = () => {
           </div>
         )}
       </nav>
-
-      {/* Project Form Modal */}
-      <Modal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        title="Start Your Project"
-      >
-        <ProjectForm onSubmit={() => setIsModalOpen(false)} />
-      </Modal>
     </>
   );
 };

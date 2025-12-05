@@ -24,6 +24,8 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   href?: string;
   /** Whether to show arrow icon */
   icon?: boolean;
+  /** Render as an anchor tag */
+  as?: "button" | "a";
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -33,6 +35,7 @@ const Button: React.FC<ButtonProps> = ({
   className = "",
   href,
   icon = true,
+  as = "button",
   ...props
 }) => {
   // Base styles applied to all button variants
@@ -60,14 +63,15 @@ const Button: React.FC<ButtonProps> = ({
     </>
   );
 
-  // Render as link if href is provided
-  if (href) {
+  // Render as link if href is provided or as="a"
+  if (href || as === "a") {
     return (
       <a
         href={href}
         target="_blank"
         rel="noopener noreferrer"
         className={combinedClasses}
+        {...(props as any)}
       >
         <Content />
       </a>

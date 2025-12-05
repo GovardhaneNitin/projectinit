@@ -23,21 +23,20 @@ const WhatsAppButton: React.FC = () => {
     >
       {/* Button */}
       <div className="relative">
-        {/* Pulse rings */}
-        <div className="absolute inset-0 bg-green-500 rounded-full animate-ping opacity-75"></div>
-        <div className="absolute inset-0 bg-green-500 rounded-full animate-pulse"></div>
+        {/* Pulse ring - single subtle animation */}
+        <div className="absolute inset-0 bg-green-500 rounded-full animate-ping opacity-40"></div>
 
-        {/* Main button */}
-        <div className="relative w-14 h-14 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-110">
-          <MessageCircle className="w-7 h-7 text-white" />
+        {/* Main button - smaller and more refined */}
+        <div className="relative w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+          <MessageCircle className="w-5 h-5 text-white" />
         </div>
       </div>
 
-      {/* Tooltip */}
+      {/* Tooltip - smaller and cleaner */}
       <div className="absolute bottom-full right-0 mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-        <div className="bg-slate-900 text-white text-sm font-medium px-4 py-2 rounded-lg shadow-lg whitespace-nowrap border border-slate-700">
-          Chat with us on WhatsApp
-          <div className="absolute top-full right-6 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-slate-900"></div>
+        <div className="bg-slate-900 text-white text-xs font-medium px-3 py-1.5 rounded-lg shadow-xl whitespace-nowrap border border-slate-700">
+          Chat on WhatsApp
+          <div className="absolute top-full right-4 w-0 h-0 border-l-[5px] border-r-[5px] border-t-[5px] border-transparent border-t-slate-900"></div>
         </div>
       </div>
     </a>
