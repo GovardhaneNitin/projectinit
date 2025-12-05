@@ -67,10 +67,32 @@ const HeroSection: React.FC = () => {
               </div>
 
               {/* Description */}
-              <p className="text-lg sm:text-xl text-slate-400 mb-8 max-w-lg leading-relaxed">
+              <p className="text-lg sm:text-xl text-slate-400 mb-6 max-w-lg leading-relaxed">
                 Tell us your topic. We build everything end-to-end while you
                 focus on your grades.
               </p>
+
+              {/* Trust Badges */}
+              <div className="flex flex-wrap items-center gap-6 mb-8 text-sm">
+                <div className="flex items-center gap-2 text-slate-400">
+                  <div className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center">
+                    <span className="text-green-500 text-xs">✓</span>
+                  </div>
+                  <span>500+ Projects Delivered</span>
+                </div>
+                <div className="flex items-center gap-2 text-slate-400">
+                  <div className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center">
+                    <span className="text-green-500 text-xs">✓</span>
+                  </div>
+                  <span>100% Unique Code</span>
+                </div>
+                <div className="flex items-center gap-2 text-slate-400">
+                  <div className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center">
+                    <span className="text-green-500 text-xs">✓</span>
+                  </div>
+                  <span>On-Time Delivery</span>
+                </div>
+              </div>
 
               {/* Call to Action Button */}
               <div className="flex flex-col sm:flex-row gap-4">
