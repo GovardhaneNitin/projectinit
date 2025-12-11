@@ -25,7 +25,6 @@ import ProjectsSection from "./components/sections/ProjectsSection";
 import PricingSection from "./components/sections/PricingSection";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
 import Testimonials from "./components/sections/Testimonials";
-import ProjectSamples from "./components/sections/ProjectSamples";
 import LanguageSection from "./components/sections/LanguageSection";
 import CallToAction from "./components/sections/CallToAction";
 
@@ -64,13 +63,10 @@ function App() {
         {/* 6. Testimonials - Social Proof */}
         <Testimonials />
 
-        {/* 7. Project Samples - Credibility */}
-        <ProjectSamples />
-
-        {/* 8. Languages & Technologies */}
+        {/* 7. Languages & Technologies */}
         <LanguageSection />
 
-        {/* 9. Final Call to Action */}
+        {/* 8. Final Call to Action */}
         <CallToAction />
       </main>
 

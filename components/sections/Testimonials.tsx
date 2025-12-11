@@ -14,20 +14,20 @@ import Section from "../ui/Section";
 
 const testimonials = [
   {
-    name: "Amit K.",
-    course: "BTech IT, 3rd Year",
+    name: "Lokesh Borse",
+    course: "MCA Management",
     rating: 5,
     text: "Needed a full-stack Next.js project with authentication and database. They delivered everything perfectly with clean code and detailed documentation. My professor was really impressed!",
   },
   {
-    name: "Rahul S.",
+    name: "Priya Verma",
     course: "BTech CSE, Final Year",
     rating: 5,
     text: "Got my MERN stack project delivered in 5 days. Code was clean, documentation was perfect, and they even helped with deployment. Scored A+ in my final presentation!",
   },
   {
-    name: "Priya M.",
-    course: "MCA, 2nd Year",
+    name: "Vishakha Kanade",
+    course: "MCA Science",
     rating: 5,
     text: "Needed an ML project urgently for my semester exam. They delivered a complete image classification system with full documentation in just 3 days. Highly recommended!",
   },

@@ -42,15 +42,8 @@ export const FEATURES: Feature[] = [
     icon: Code2,
   },
   {
-    id: "deployment",
-    title: "Live Deployment Included",
-    description:
-      "Your project hosted and running live, ready to demo instantly.",
-    icon: Rocket,
-  },
-  {
     id: "docs",
-    title: "Complete Documentation Package",
+    title: "Complete Documentation",
     description:
       "Synopsis, DFD, System Design, ER Diagrams, and comprehensive final report.",
     icon: FileText,
@@ -63,18 +56,25 @@ export const FEATURES: Feature[] = [
     icon: ShieldCheck,
   },
   {
-    id: "changes",
-    title: "Free Revisions & Adjustments",
+    id: "portfolio",
+    title: "Create your personalized portfolio website",
     description:
-      "Unlimited minor changes post-delivery to match your requirements perfectly.",
-    icon: RefreshCcw,
+      "Stand out with a professional portfolio showcasing your projects and skills.",
+    icon: Globe,
   },
   {
-    id: "delivery",
-    title: "7-Day Post-Submission Support",
+    id: "hackathon",
+    title: "Projects for your hackathon",
     description:
-      "Get expert assistance and troubleshooting for a full week after delivery.",
-    icon: LifeBuoy,
+      "Get innovative project ideas and implementations ready for hackathons.",
+    icon: Layers,
+  },
+  {
+    id: "deployment",
+    title: "Live Deployment",
+    description:
+      "Your project hosted and running live, ready to demo instantly.",
+    icon: Rocket,
   },
 ];
 
@@ -84,16 +84,16 @@ export const FEATURES: Feature[] = [
  */
 export const PROJECT_TYPES: ProjectType[] = [
   {
+    id: "fullstack",
+    title: "Final Year Major Project",
+    examples: "Full-Stack Systems, Enterprise Apps, Advanced Architectures",
+    icon: Layers,
+  },
+  {
     id: "web",
     title: "Web Development",
     examples: "MERN Stack, LAMP Stack, E-commerce Sites, Portfolio Websites",
     icon: Globe,
-  },
-  {
-    id: "app",
-    title: "Mobile App Development",
-    examples: "React Native, Flutter, CRUD Apps, Authentication Systems",
-    icon: Smartphone,
   },
   {
     id: "ai",
@@ -110,10 +110,10 @@ export const PROJECT_TYPES: ProjectType[] = [
     icon: Database,
   },
   {
-    id: "fullstack",
-    title: "Final Year Premium Projects",
-    examples: "Full-Stack Systems, Enterprise Apps, Advanced Architectures",
-    icon: Layers,
+    id: "app",
+    title: "Mobile App Development",
+    examples: "React Native, Flutter, CRUD Apps, Authentication Systems",
+    icon: Smartphone,
   },
 ];
 
@@ -125,33 +125,33 @@ export const PRICING_TIERS: PricingTier[] = [
   {
     id: "basic",
     name: "Basic Mini Project",
-    priceRange: "₹500 - ₹1000",
+    priceRange: "₹999",
     features: [
       "Full Source Code",
       "Synopsis",
       "Setup Instructions",
-      "1 Week Delivery",
+      "Customized Delivery",
     ],
     recommended: false,
   },
   {
     id: "standard",
     name: "Standard Web/App Project",
-    priceRange: "₹1500 - ₹3000",
+    priceRange: "₹2000 - ₹3000",
     features: [
       "Full Source Code",
       "Synopsis + Full Documentation",
       "Professional PPT",
       "Project Deployment",
       "Free Minor Changes",
-      "1-2 Weeks Delivery",
+      "Customized Delivery",
     ],
     recommended: true,
   },
   {
     id: "premium",
-    name: "Premium ML/Full Stack",
-    priceRange: "₹3000 - ₹6000",
+    name: "Premium Full Stack Projects",
+    priceRange: "₹4000 - ₹6000",
     features: [
       "Full Source Code",
       "Synopsis + Full Documentation",
@@ -160,7 +160,7 @@ export const PRICING_TIERS: PricingTier[] = [
       "Project Deployment",
       "One-to-One Project Explanation",
       "Free Revisions & Changes",
-      "1-2 Weeks Delivery",
+      "Customized Delivery",
     ],
     recommended: false,
   },

@@ -11,7 +11,7 @@ const Footer: React.FC = () => {
     <footer className="py-8 bg-black border-t border-slate-900 text-center font-mono text-xs text-slate-600">
       <div className="max-w-7xl mx-auto px-4">
         <p>
-          &copy; {new Date().getFullYear()} ProjectInit. Built for Developers.
+          &copy; {new Date().getFullYear()} ProjectInit. Built for Students.
         </p>
       </div>
     </footer>

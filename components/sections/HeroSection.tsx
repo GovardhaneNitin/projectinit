@@ -72,7 +72,7 @@ const HeroSection: React.FC = () => {
                 <div className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center">
                   <span className="text-green-500 text-xs">✓</span>
                 </div>
-                <span>500+ Projects Delivered</span>
+                <span>30+ Projects Delivered</span>
               </div>
               <div className="flex items-center gap-2 text-slate-400">
                 <div className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center">
