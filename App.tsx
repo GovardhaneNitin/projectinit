@@ -3,13 +3,14 @@
  *
  * Root component that composes all sections of the landing page.
  * Structure:
- * - Layout: Navbar (fixed), Main content, Footer, WhatsApp Button
- * - Sections: Hero, Features, Projects, Pricing, Why Choose Us, Testimonials, Samples, Urgency, Languages, Call-to-Action
+ * - Layout: Navbar (fixed), Main content, Footer
+ * - Sections: Hero, Features, Projects, Pricing, Why Choose Us, Testimonials, Languages, Call-to-Action
+ * - Floating: WhatsApp Button
  *
  * All sections are properly organized in their respective folders:
  * - components/layout: Navbar, Footer
  * - components/sections: All content sections
- * - components/ui: Reusable UI components (Button, Section, CodeBlockDisplay, WhatsAppButton)
+ * - components/ui: Reusable UI components (Button, Section, CodeBlockDisplay, WhatsAppButton, EarlyBirdModal)
  */
 
 import React from "react";
@@ -33,9 +34,17 @@ import WhatsAppButton from "./components/ui/WhatsAppButton";
 
 /**
  * Main Application Component
- * Renders the complete landing page with all sections in optimized order
- * Recommended structure: Hero → What You Get → Project Types → Pricing →
- * Why Choose Us → Testimonials → Samples → Urgency → Languages → Final CTA
+ * Renders the complete landing page with all sections in optimized order.
+ *
+ * Section Flow:
+ * 1. Hero → Initial landing with early bird offer
+ * 2. Features → What students get with projects
+ * 3. Project Types → Popular project categories
+ * 4. Pricing → Three tier pricing structure
+ * 5. Why Choose Us → Trust building section
+ * 6. Testimonials → Student success stories
+ * 7. Languages → Technology stack showcase
+ * 8. Call to Action → Final conversion push
  */
 function App() {
   return (

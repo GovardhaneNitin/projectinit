@@ -11,7 +11,7 @@
  */
 
 import React from "react";
-import { PROJECT_TYPES, WHATSAPP_LINK } from "../../constants";
+import { PROJECT_TYPES } from "../../constants";
 import Section from "../ui/Section";
 import Button from "../ui/Button";
 import { LucideIcon } from "lucide-react";
@@ -104,12 +104,8 @@ const ProjectsSection: React.FC = () => {
         <p className="text-slate-500 font-mono text-sm mb-4">
           // Don't see your project type? We handle custom requests too!
         </p>
-        <Button
-          href={WHATSAPP_LINK}
-          variant="secondary"
-          className="inline-flex"
-        >
-          Discuss Your Project
+        <Button variant="secondary" className="inline-flex">
+          Join Early Bird Offer
         </Button>
       </div>
     </Section>

@@ -15,9 +15,11 @@
 import React from "react";
 import Button from "../ui/Button";
 import CodeBlockDisplay from "../ui/CodeBlockDisplay";
-import { WHATSAPP_LINK } from "../../constants";
+import EarlyBirdModal from "../ui/EarlyBirdModal";
 
 const HeroSection: React.FC = () => {
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
+
   return (
     <div className="relative pt-20 pb-16 lg:pt-28 lg:pb-20 overflow-hidden bg-grid">
       {/* Background Gradient Glow Effect */}
@@ -88,14 +90,24 @@ const HeroSection: React.FC = () => {
               </div>
             </div>
 
+            {/* Early Bird Offer Callout */}
+            <div className="mb-6 relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-brand-500 to-purple-500 rounded-lg blur opacity-25 group-hover:opacity-40 transition-opacity"></div>
+              <div className="relative bg-gradient-to-r from-brand-900/50 to-purple-900/30 border border-brand-500/50 rounded-lg p-4 backdrop-blur-sm">
+                <p className="text-brand-300 font-mono text-sm font-semibold">
+                  <span className="text-yellow-400">⚡</span> Early Bird Offer:
+                  Join now for exclusive discounts
+                </p>
+              </div>
+            </div>
+
             {/* Call to Action Button */}
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
-                as="a"
-                href={WHATSAPP_LINK}
+                onClick={() => setIsModalOpen(true)}
                 className="text-base sm:text-lg px-8 py-4"
               >
-                Get Your Project Now
+                Join Early Bird Offer
               </Button>
             </div>
           </div>
@@ -110,6 +122,12 @@ const HeroSection: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {/* Early Bird Modal */}
+      <EarlyBirdModal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+      />
     </div>
   );
 };

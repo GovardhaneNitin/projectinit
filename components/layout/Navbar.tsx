@@ -102,7 +102,7 @@ const Navbar: React.FC = () => {
                   className="!px-4 !py-2 text-xs uppercase tracking-wider"
                   icon={false}
                 >
-                  Start_Project
+                  Get Started
                 </Button>
               </div>
             </div>
@@ -165,7 +165,7 @@ const Navbar: React.FC = () => {
                   onClick={() => setIsOpen(false)}
                   fullWidth
                 >
-                  START_PROJECT
+                  Get Started
                 </Button>
               </div>
             </div>

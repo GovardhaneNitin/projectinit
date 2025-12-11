@@ -13,7 +13,6 @@
 import React from "react";
 import Button from "../ui/Button";
 import { Hash } from "lucide-react";
-import { WHATSAPP_LINK } from "../../constants";
 
 const CallToAction: React.FC = () => {
   return (
@@ -47,12 +46,10 @@ const CallToAction: React.FC = () => {
         {/* Main CTA Button */}
         <div>
           <Button
-            as="a"
-            href={WHATSAPP_LINK}
             variant="primary"
             className="text-lg px-8 py-4 w-full sm:w-auto shadow-[0_0_30px_rgba(139,92,246,0.2)]"
           >
-            Send Your Requirement
+            Join Early Bird Offer
           </Button>
         </div>
 

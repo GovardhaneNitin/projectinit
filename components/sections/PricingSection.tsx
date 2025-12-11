@@ -87,7 +87,7 @@ const PricingCard: React.FC<PricingCardProps> = ({
           className={recommended ? "shadow-lg shadow-brand-500/20" : ""}
           icon={false}
         >
-          Get_Quote
+          npm_start_project
         </Button>
       </div>
     </div>
