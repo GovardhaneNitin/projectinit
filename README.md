@@ -47,7 +47,7 @@ npm run deploy
 
 ## 🌐 Live Demo
 
-Visit: **[projectinit.in](https://projectinit.in)** *(Custom domain)*  
+Visit: **[projectinit.in](https://projectinit.in)** _(Custom domain)_  
 GitHub Pages: **[govardhannenitin.github.io/projectinit](https://govardhannenitin.github.io/projectinit)**
 
 ---
