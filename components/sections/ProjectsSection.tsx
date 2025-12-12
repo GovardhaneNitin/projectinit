@@ -91,6 +91,7 @@ const ProjectsSection: React.FC = () => {
           <div className="relative">
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4 text-white">
               <span className="text-brand-500 font-mono text-xl mr-2">03.</span>
+              Popular Project Types
             </h2>
 
             {/* Enhanced Underline with Animation */}
