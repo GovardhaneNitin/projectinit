@@ -25,72 +25,69 @@ import FeaturesSection from "./components/sections/FeaturesSection";
 import HowItWorks from "./components/sections/HowItWorks";
 import ProjectsSection from "./components/sections/ProjectsSection";
 import PricingSection from "./components/sections/PricingSection";
-import ComparisonTable from "./components/sections/ComparisonTable";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
-import FAQ from "./components/sections/FAQ";
 import Testimonials from "./components/sections/Testimonials";
 import LanguageSection from "./components/sections/LanguageSection";
 import CallToAction from "./components/sections/CallToAction";
+import FAQ from "./components/sections/FAQ";
 
 // UI Components
 import WhatsAppButton from "./components/ui/WhatsAppButton";
 
 /**
  * Main Application Component
- * Renders the complete landing page with all sections in optimized order.
+ *
+ * Renders the complete landing page with all sections in optimized conversion flow.
+ * Each section has consistent py-20 spacing for uniform layout.
  *
  * Section Flow:
- * 1. Hero → Initial landing with early bird offer
- * 2. Features → What students get with projects
- * 3. How It Works → Step-by-step process timeline
- * 4. Project Types → Popular project categories
- * 5. Pricing → Three tier pricing structure
- * 6. Comparison Table → Why choose us vs DIY/Others
- * 7. Why Choose Us → Additional trust building
- * 8. Testimonials → Student success stories
- * 9. Languages → Technology stack showcase
- * 10. Call to Action → Final conversion push
- * 11. FAQ → Common questions answered
+ * 1. Hero → Initial landing with early bird offer modal
+ * 2. Features → What students get with each project
+ * 3. How It Works → 5-step transparent process timeline
+ * 4. Project Types → Popular project categories showcase
+ * 5. Pricing → Three-tier pricing structure
+ * 6. Why Choose Us → Trust building with key advantages
+ * 7. Testimonials → Student success stories and reviews
+ * 8. Languages → Technology stack we master
+ * 9. Call to Action → Final conversion push with git theme
+ * 10. FAQ → Common questions to reduce friction
  */
 function App() {
   return (
     <div className="min-h-screen bg-dark-950 text-slate-200 font-sans selection:bg-brand-500/30">
-      {/* Fixed Navigation Bar */}
+      {/* Fixed Navigation Bar - Always visible at top */}
       <Navbar />
 
-      {/* Main Content */}
+      {/* Main Content - All sections flow sequentially */}
       <main>
-        {/* 1. Hero/Landing Section */}
+        {/* 1. Hero Section - Landing page with CTA */}
         <HeroSection />
 
-        {/* 2. What You Get - Features Section */}
+        {/* 2. Features Section - Value proposition */}
         <FeaturesSection />
 
-        {/* 3. How It Works - Process Timeline */}
+        {/* 3. Process Section - How we work */}
         <HowItWorks />
 
-        {/* 4. Popular Project Types */}
+        {/* 4. Projects Section - What we build */}
         <ProjectsSection />
 
-        {/* 5. Pricing */}
+        {/* 5. Pricing Section - Cost transparency */}
         <PricingSection />
 
-        {/* 6. Comparison Table */}
-        <ComparisonTable />
-
-        {/* 7. Why Choose Us - Trust Building */}
+        {/* 6. Trust Section - Why choose us */}
         <WhyChooseUs />
 
-        {/* 8. Testimonials - Social Proof */}
+        {/* 7. Testimonials Section - Social proof */}
         <Testimonials />
 
-        {/* 9. Languages & Technologies */}
+        {/* 8. Technologies Section - Tech stack showcase */}
         <LanguageSection />
 
-        {/* 10. Final Call to Action */}
+        {/* 9. CTA Section - Final conversion opportunity */}
         <CallToAction />
 
-        {/* 11. FAQ - Common Questions */}
+        {/* 10. FAQ Section - Address common concerns */}
         <FAQ />
       </main>
 

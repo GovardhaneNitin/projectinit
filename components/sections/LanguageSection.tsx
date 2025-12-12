@@ -100,9 +100,7 @@ const LanguageSection: React.FC = () => {
 
           <div className="relative">
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4 text-white">
-              <span className="text-brand-500 font-mono text-xl mr-2">08.</span>
-              Technologies We Master
-            </h2>
+            <span className="text-brand-500 font-mono text-xl mr-2">07.</span>
 
             {/* Enhanced Underline with Animation */}
             <div className="flex items-center justify-center gap-2 mb-4">
