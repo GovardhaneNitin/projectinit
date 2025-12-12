@@ -94,16 +94,33 @@ const LanguageSection: React.FC = () => {
     <section className="py-20 bg-slate-950 border-t border-slate-900">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
-            <span className="text-brand-500 font-mono text-xl mr-2">07.</span>
-            Technologies We Master
-          </h2>
-          <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
-          <p className="text-slate-400 mt-4 max-w-2xl mx-auto">
-            From web to mobile, AI to databases — we build projects in any
-            language or framework you need
-          </p>
+        <div className="mb-16 text-center relative">
+          {/* Background Decoration */}
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-brand-500/5 rounded-full blur-3xl"></div>
+
+          <div className="relative">
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4 text-white">
+              <span className="text-brand-500 font-mono text-xl mr-2">07.</span>
+              Technologies We Master
+            </h2>
+
+            {/* Enhanced Underline with Animation */}
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <div className="h-0.5 w-8 bg-gradient-to-r from-transparent to-brand-500"></div>
+              <div className="h-1 w-20 bg-gradient-to-r from-brand-600 via-brand-500 to-brand-600 rounded-full"></div>
+              <div className="h-0.5 w-8 bg-gradient-to-l from-transparent to-brand-500"></div>
+            </div>
+
+            <p className="text-slate-400 mt-4 max-w-2xl mx-auto text-lg">
+              From web to mobile, AI to databases — we build projects in any
+              language or framework you need
+            </p>
+
+            {/* Decorative Code Comment */}
+            <p className="text-brand-500/60 font-mono text-xs mt-3">
+              {"// Tech stack library ↓"}
+            </p>
+          </div>
         </div>
 
         {/* Technologies Grid */}

@@ -102,16 +102,32 @@ const PricingSection: React.FC = () => {
   return (
     <Section id="pricing" darker className="border-t border-slate-900">
       {/* Section Header */}
-      <div className="text-center max-w-2xl mx-auto mb-16">
-        <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
-          <span className="text-brand-500 font-mono text-xl mr-2">03.</span>
-          Pricing Guide
-        </h2>
-        <div className="h-1 w-20 bg-brand-600 rounded-full mx-auto"></div>
-        <p className="text-slate-400 mt-4">
-          Transparent pricing based on project complexity and requirements. Each
-          project is unique, and costs are determined by scope and features.
-        </p>
+      <div className="mb-16 text-center relative">
+        {/* Background Decoration */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-brand-500/5 rounded-full blur-3xl"></div>
+
+        <div className="relative">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4 text-white">
+            <span className="text-brand-500 font-mono text-xl mr-2">03.</span>
+            Pricing Guide
+          </h2>
+
+          {/* Enhanced Underline with Animation */}
+          <div className="flex items-center justify-center gap-2 mb-4">
+            <div className="h-0.5 w-8 bg-gradient-to-r from-transparent to-brand-500"></div>
+            <div className="h-1 w-20 bg-gradient-to-r from-brand-600 via-brand-500 to-brand-600 rounded-full"></div>
+            <div className="h-0.5 w-8 bg-gradient-to-l from-transparent to-brand-500"></div>
+          </div>
+
+          <p className="text-slate-400 mt-4 max-w-2xl mx-auto text-lg">
+            Transparent pricing based on project complexity and requirements
+          </p>
+
+          {/* Decorative Code Comment */}
+          <p className="text-brand-500/60 font-mono text-xs mt-3">
+            {"// Choose your package ↓"}
+          </p>
+        </div>
       </div>
 
       {/* Pricing Cards Grid */}
