@@ -22,9 +22,12 @@ import Footer from "./components/layout/Footer";
 // Section Components
 import HeroSection from "./components/sections/HeroSection";
 import FeaturesSection from "./components/sections/FeaturesSection";
+import HowItWorks from "./components/sections/HowItWorks";
 import ProjectsSection from "./components/sections/ProjectsSection";
 import PricingSection from "./components/sections/PricingSection";
+import ComparisonTable from "./components/sections/ComparisonTable";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
+import FAQ from "./components/sections/FAQ";
 import Testimonials from "./components/sections/Testimonials";
 import LanguageSection from "./components/sections/LanguageSection";
 import CallToAction from "./components/sections/CallToAction";
@@ -39,12 +42,15 @@ import WhatsAppButton from "./components/ui/WhatsAppButton";
  * Section Flow:
  * 1. Hero → Initial landing with early bird offer
  * 2. Features → What students get with projects
- * 3. Project Types → Popular project categories
- * 4. Pricing → Three tier pricing structure
- * 5. Why Choose Us → Trust building section
- * 6. Testimonials → Student success stories
- * 7. Languages → Technology stack showcase
- * 8. Call to Action → Final conversion push
+ * 3. How It Works → Step-by-step process timeline
+ * 4. Project Types → Popular project categories
+ * 5. Pricing → Three tier pricing structure
+ * 6. Comparison Table → Why choose us vs DIY/Others
+ * 7. Why Choose Us → Additional trust building
+ * 8. Testimonials → Student success stories
+ * 9. Languages → Technology stack showcase
+ * 10. Call to Action → Final conversion push
+ * 11. FAQ → Common questions answered
  */
 function App() {
   return (
@@ -60,23 +66,32 @@ function App() {
         {/* 2. What You Get - Features Section */}
         <FeaturesSection />
 
-        {/* 3. Popular Project Types */}
+        {/* 3. How It Works - Process Timeline */}
+        <HowItWorks />
+
+        {/* 4. Popular Project Types */}
         <ProjectsSection />
 
-        {/* 4. Pricing */}
+        {/* 5. Pricing */}
         <PricingSection />
 
-        {/* 5. Why Choose Us - Trust Building */}
+        {/* 6. Comparison Table */}
+        <ComparisonTable />
+
+        {/* 7. Why Choose Us - Trust Building */}
         <WhyChooseUs />
 
-        {/* 6. Testimonials - Social Proof */}
+        {/* 8. Testimonials - Social Proof */}
         <Testimonials />
 
-        {/* 7. Languages & Technologies */}
+        {/* 9. Languages & Technologies */}
         <LanguageSection />
 
-        {/* 8. Final Call to Action */}
+        {/* 10. Final Call to Action */}
         <CallToAction />
+
+        {/* 11. FAQ - Common Questions */}
+        <FAQ />
       </main>
 
       {/* Footer */}
