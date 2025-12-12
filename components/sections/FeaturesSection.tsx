@@ -14,7 +14,7 @@
 import React from "react";
 import { FEATURES } from "../../constants";
 import Section from "../ui/Section";
-import { LucideIcon, ChevronRight } from "lucide-react";
+import { LucideIcon } from "lucide-react";
 
 /**
  * Individual Feature Item Component
@@ -37,20 +37,13 @@ const FeatureItem: React.FC<FeatureItemProps> = ({
 }) => {
   return (
     <div className="group relative">
-      {/* Console.log() style container */}
+      {/* Clean card container */}
       <div className="bg-slate-900/60 backdrop-blur-sm border border-slate-800 hover:border-brand-500/50 rounded-lg p-5 transition-all duration-300 hover:shadow-xl hover:shadow-brand-500/10 hover:-translate-y-1">
-        {/* Header with line number and method */}
-        <div className="flex items-center gap-2 mb-4 font-mono text-xs text-slate-500">
-          <span className="px-2 py-0.5 bg-slate-800 rounded text-brand-400 font-bold">
+        {/* Header with number badge */}
+        <div className="flex items-center gap-2 mb-4">
+          <span className="px-2 py-0.5 bg-slate-800 rounded text-brand-400 font-bold font-mono text-xs">
             {String(index + 1).padStart(2, "0")}
           </span>
-          <ChevronRight className="w-3 h-3 text-brand-500" />
-          <span className="text-purple-400">console</span>
-          <span className="text-slate-600">.</span>
-          <span className="text-blue-400">log</span>
-          <span className="text-slate-600">(</span>
-          <span className="text-emerald-400">feature</span>
-          <span className="text-slate-600">)</span>
         </div>
 
         {/* Icon and Title Row */}
@@ -63,7 +56,7 @@ const FeatureItem: React.FC<FeatureItemProps> = ({
           </h3>
         </div>
 
-        {/* Description as code comment */}
+        {/* Description */}
         <div className="pl-0">
           <p className="text-slate-400 text-sm leading-relaxed">
             {description}
