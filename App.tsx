@@ -24,6 +24,7 @@ import HeroSection from "./components/sections/HeroSection";
 import FeaturesSection from "./components/sections/FeaturesSection";
 import HowItWorks from "./components/sections/HowItWorks";
 import ProjectsSection from "./components/sections/ProjectsSection";
+import ProjectDemos from "./components/sections/ProjectDemos";
 import PricingSection from "./components/sections/PricingSection";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
 import Testimonials from "./components/sections/Testimonials";
@@ -45,12 +46,13 @@ import WhatsAppButton from "./components/ui/WhatsAppButton";
  * 2. Features → What students get with each project
  * 3. How It Works → 5-step transparent process timeline
  * 4. Project Types → Popular project categories showcase
- * 5. Pricing → Three-tier pricing structure
- * 6. Why Choose Us → Trust building with key advantages
- * 7. Testimonials → Student success stories and reviews
- * 8. Languages → Technology stack we master
- * 9. Call to Action → Final conversion push with git theme
- * 10. FAQ → Common questions to reduce friction
+ * 5. Project Demos → Live examples of delivered projects
+ * 6. Pricing → Three-tier pricing structure
+ * 7. Why Choose Us → Trust building with key advantages
+ * 8. Testimonials → Student success stories and reviews
+ * 9. Languages → Technology stack we master
+ * 10. Call to Action → Final conversion push with git theme
+ * 11. FAQ → Common questions to reduce friction
  */
 function App() {
   return (
@@ -72,22 +74,25 @@ function App() {
         {/* 4. Projects Section - What we build */}
         <ProjectsSection />
 
-        {/* 5. Pricing Section - Cost transparency */}
+        {/* 5. Demos Section - Live project examples */}
+        <ProjectDemos />
+
+        {/* 6. Pricing Section - Cost transparency */}
         <PricingSection />
 
-        {/* 6. Trust Section - Why choose us */}
+        {/* 7. Trust Section - Why choose us */}
         <WhyChooseUs />
 
-        {/* 7. Testimonials Section - Social proof */}
+        {/* 8. Testimonials Section - Social proof */}
         <Testimonials />
 
-        {/* 8. Technologies Section - Tech stack showcase */}
+        {/* 9. Technologies Section - Tech stack showcase */}
         <LanguageSection />
 
-        {/* 9. CTA Section - Final conversion opportunity */}
+        {/* 10. CTA Section - Final conversion opportunity */}
         <CallToAction />
 
-        {/* 10. FAQ Section - Address common concerns */}
+        {/* 11. FAQ Section - Address common concerns */}
         <FAQ />
       </main>
 
